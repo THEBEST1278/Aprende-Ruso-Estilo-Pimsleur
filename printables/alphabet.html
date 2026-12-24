@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tabla del cirílico</title>
+  <style>
+    /* A printable chart, made from app/letters.js so it always matches the app. One page per part. */
+    :root { --ink: #121a2b; --muted: #55607a; --line: #d5dcea; --blue: #a3243b; --stone: #2456a8; --paper: #ffffff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 900px; margin: 0 auto; padding: 24px 16px 48px; }
+    h1 { font-size: 1.6rem; margin: 0 0 4px; }
+    .sub { color: var(--muted); margin: 0 0 20px; }
+    h2 { font-size: 1.15rem; margin: 28px 0 10px; border-bottom: 2px solid var(--blue); padding-bottom: 4px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+    .cell { border: 1px solid var(--line); border-radius: 10px; padding: 10px 10px 8px; text-align: center; break-inside: avoid; }
+    .glyph { font-size: 2.6rem; line-height: 1.1; font-weight: 700; color: var(--blue); }
+    .false .glyph, .sign .glyph { color: var(--stone); }
+    .name { font-weight: 600; margin-top: 2px; }
+    .sound { color: var(--muted); font-size: .85rem; }
+    .ex { font-size: .85rem; margin-top: 4px; }
+    .ex span[lang] { font-weight: 600; }
+    .tip { color: var(--muted); font-size: .85rem; margin: 6px 0 0; }
+    .print { font: inherit; border: 1px solid var(--blue); color: var(--blue); background: none; border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+    footer { color: var(--muted); font-size: .8rem; margin-top: 32px; }
+    @media print {
+      main { padding: 0; max-width: none; }
+      .print, .back { display: none; }
+      h2 { break-after: avoid; }
+      section { break-before: page; }
+      section:first-of-type { break-before: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="back"><a href="../">← Volver a la app</a></p>
+    <h1>Ruso: el alfabeto cirílico</h1>
+    <p class="sub">Las 33 letras, mayúscula y minúscula, con su sonido y una palabra que las usa. La tilde en los ejemplos marca la sílaba fuerte: los libros rusos no la escriben, pero este curso siempre la muestra. Las falsas amigas (en azul) parecen letras nuestras pero son otros sonidos.</p>
+    <div id="chart"></div>
+    <footer>Aprende ruso de oído · CC BY-SA 4.0</footer>
+  </main>
+  <script src="../app/lang.js"></script>
+  <script src="../app/letters.js"></script>
+  <script>
+    const parts = [
+      { title: 'Igual que en español', keys: /^same$/, tip: 'Cinco letras se ven y suenan como en español. Solo la о cambia: sin acento se dice a, así que молоко́ es ma-la-KO.' },
+      { title: 'Falsas amigas', keys: /^false$/, tip: 'Parecen letras nuestras pero son otros sonidos: В es v, Н es n, Р es r, С es s, У es u, Х es una jota. Apréndelas primero, son las que confunden.' },
+      { title: 'Formas nuevas', keys: /^(new1|new2)$/, tip: 'Letras nuevas para sonidos conocidos, y las que silban: Ж zh, un zumbido; Ш sh; Щ una sh larga y suave; Ч ch; Ц ts. Й es una y corta que cierra la sílaba: мой, mi.' },
+      { title: 'Vocales y signos', keys: /^(vowels|signs)$/, tip: 'Я, Ю, Ё y Е son ya, yu, yo y ye, y vuelven suave la consonante de antes. Ы es una i profunda, con la lengua hacia atrás. Ь no suena, pero suaviza el sonido de antes; Ъ lo deja duro. Ё siempre lleva el acento.' },
+    ];
+    const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    const chart = document.getElementById('chart');
+    for (const part of parts) {
+      const sec = el('section');
+      sec.append(el('h2', null, part.title));
+      const grid = el('div', 'grid');
+      for (const g of window.LETTERS.groups.filter(g => part.keys.test(g.key))) {
+        for (const it of g.items) {
+          const c = el('div', 'cell ' + it.kind);
+          const glyph = el('div', 'glyph', it.th); glyph.lang = 'ru';
+          const nm = el('div', 'name', it.sound);
+          c.append(glyph, nm);
+          if (it.example) {
+            const ex = el('div', 'ex');
+            const he = el('span', null, it.example.th); he.lang = 'ru';
+            ex.append(he, ` ${window.LANG.romanize(it.example.th)}, ${it.example.en}`);
+            c.append(ex);
+          }
+          grid.append(c);
+        }
+      }
+      sec.append(grid, el('p', 'tip', part.tip));
+      chart.append(sec);
+    }
+  </script>
+</body>
+</html>
