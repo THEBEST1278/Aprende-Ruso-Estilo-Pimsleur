@@ -1196,7 +1196,7 @@
     const group = nextLetterGroup();
     const doReview = mode !== 'new' && due.length > 0;
     const doNew = mode !== 'review' && group != null;
-    if (!doReview && !doNew) return alert(mode === 'review' ? 'No hay sonidos para repasar ahora.' : mode === 'new' ? 'Ya aprendiste todos los sonidos. ¡Sigue repasando!' : 'No hay nada que estudiar ahora. ¡Vuelve mañana!');
+    if (!doReview && !doNew) return alert(mode === 'review' ? 'No hay letras para repasar ahora.' : mode === 'new' ? 'Ya aprendiste todas las letras. ¡Sigue repasando!' : 'No hay nada que estudiar ahora. ¡Vuelve mañana!');
     beginSession(true);
     talkMode = false;
     try {
@@ -1209,7 +1209,7 @@
       if (doNew) {
         const fresh = LETTERS_ALL.filter(i => i.group === group && !store.items[i.id]).map(i => i.id);
         setBar('line');
-        await narrate('Ahora unos sonidos nuevos.');
+        await narrate('Ahora unas letras nuevas.');
         await runCards(newRound([], fresh));
         if (S.letterFocus === group && !hasNewLetters(group)) delete S.letterFocus;
       }
@@ -1243,7 +1243,7 @@
         const b = document.createElement('button');
         b.className = 'study-next' + (fresh && S.letterFocus === gi ? ' on' : '');
         b.textContent = fresh ? 'Aprender' : 'Repetir';
-        b.title = fresh ? 'Aprende estos sonidos ahora; el Empezar de cada día sigue con ellos' : 'Practica estos sonidos otra vez (su calendario de repaso no cambia)';
+        b.title = fresh ? 'Aprende estas letras ahora; el Empezar de cada día sigue con ellas' : 'Practica estas letras otra vez (su calendario de repaso no cambia)';
         b.onclick = e => { e.preventDefault(); startLetterGroup(gi); };
         sum.appendChild(b);
       }
@@ -1527,7 +1527,7 @@
     show('session');
     $('sessionWordsBox').hidden = drill; // a drill has no list to look things up in
     if (!drill) $('sessionWords').appendChild($(letters ? 'letterPanel' : 'vocabPanel'));
-    $('sessionWordsTitle').textContent = letters ? 'Lista de sonidos' : 'Lista de palabras';
+    $('sessionWordsTitle').textContent = letters ? 'Lista de letras' : 'Lista de palabras';
     showGlyph(null);
     ui.feedback.textContent = '';
     synth.cancel();
@@ -1768,10 +1768,10 @@
     $('statLettersDue').textContent = lDue;
     $('statLettersNew').textContent = lFresh;
     $('statLettersLearned').textContent = LETTERS_ALL.filter(i => store.items[i.id]).length;
-    $('lettersNext').textContent = lGroup != null ? LETTER_GROUPS[lGroup].title : 'Todos los sonidos aprendidos';
-    $('startLetters').textContent = lDue && lFresh ? '▶  Empezar: repaso + sonidos nuevos' : lDue ? '▶  Empezar el repaso' : lFresh ? '▶  Aprender sonidos nuevos' : '▶  Empezar';
+    $('lettersNext').textContent = lGroup != null ? LETTER_GROUPS[lGroup].title : 'Todas las letras aprendidas';
+    $('startLetters').textContent = lDue && lFresh ? '▶  Empezar: repaso + letras nuevas' : lDue ? '▶  Empezar el repaso' : lFresh ? '▶  Aprender letras nuevas' : '▶  Empezar';
     $('startLettersReview').textContent = lDue ? `Solo repaso · ${lDue} tarjetas` : 'No hay repasos pendientes';
-    $('startLettersNew').textContent = lFresh ? `Solo sonidos nuevos · ${lFresh}` : 'No hay sonidos nuevos';
+    $('startLettersNew').textContent = lFresh ? `Solo letras nuevas · ${lFresh}` : 'No hay letras nuevas';
     $('lettersEstimate').textContent = lDue || lFresh ? `Unos ${Math.max(1, Math.round(lDue * 0.3 + lFresh * 0.7))} min` : 'Todo listo por hoy. Vuelve mañana.';
     renderToday();
     renderLessons();
@@ -2253,7 +2253,7 @@
     const lettersKnown = LETTERS_ALL.filter(i => ['known', 'mastered'].includes(strength(i.id))).length;
     const lettersSeen = LETTERS_ALL.filter(i => store.items[i.id]).length;
     $('totals').textContent = `${totalCards} tarjetas repasadas · ${totalMin} min de estudio · ${mastered} frases dominadas · ${Object.keys(store.log).length} días de práctica · racha de ${streak()} días`;
-    $('letterTotals').textContent = `${lettersSeen} de ${LETTERS_ALL.length} sonidos empezados · ${lettersKnown} sabidos o dominados`;
+    $('letterTotals').textContent = `${lettersSeen} de ${LETTERS_ALL.length} letras empezadas · ${lettersKnown} sabidas o dominadas`;
   }
   function renderVoiceInfo() {
     const el = document.getElementById('voiceInfo');
