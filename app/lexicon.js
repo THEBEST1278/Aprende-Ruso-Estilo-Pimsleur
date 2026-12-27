@@ -714,3 +714,35 @@ return {
   "ё": L("(la letra Ё)", []),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "откры́то": { en: "abierto", match: ["abierto"] },
+  "закры́то": { en: "cerrado", match: ["cerrado"] },
+  "си́льный": { en: "fuerte", match: [] },
+  "кафе́": { en: "café (el lugar)", match: ["café"] },
+  "встре́чи": { en: "encuentro (до встре́чи: nos vemos)", match: [] },
+  "сходи́": { en: "ve (y vuelve)", match: ["ve"] },
+  "нужны́": { en: "hacen falta (нам нужны́: necesitamos)", match: [] },
+  "я́йца": { en: "huevos", match: ["huevos"] },
+  "помидо́ров": { en: "(de) tomates", match: ["tomates"] },
+  "покупа́й": { en: "compra", match: [] },
+  "Каза́ни": { en: "(en) Kazán", match: ["kazán"] },
+  "еда́": { en: "comida", match: ["comida"] },
+  "вку́сная": { en: "rica", match: [] },
+  "гости́нице": { en: "(en) el hotel", match: ["el hotel"] },
+  "скуча́ю": { en: "extraño", match: ["extraño"] },
+  "по": { en: "por (скуча́ю по тебе́: te extraño)", match: ["por"] },
+  "ты": { en: "tú", match: [] },
+  "тебя́": { en: "ti, te", match: ["ti", "te"] },
+  "пей": { en: "toma, bebe", match: ["toma"] },
+  "спи": { en: "duerme", match: ["duerme"] },
+  "ходи́": { en: "ve (не ходи́: no vayas)", match: ["ve"] },
+  "рабо́ту": { en: "(al) trabajo", match: ["trabajo"] },
+  "выздора́вливай": { en: "que te mejores", match: ["que te mejores"] },
+  "пошла́": { en: "(ella) fue", match: ["fue"] },
+  "сказа́ла": { en: "(ella) dijo", match: ["dijo"] },
+  "волнова́лась": { en: "(ella) estaba preocupada", match: ["estaba", "preocupada"] },
+  "мужчи́на": { en: "un hombre", match: ["un hombre"] },
+  "сказа́л": { en: "(él) dijo", match: ["dijo"] },
+});

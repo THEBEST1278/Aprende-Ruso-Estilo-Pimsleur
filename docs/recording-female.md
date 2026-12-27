@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 789 recorded so far.
+For a woman: these are the forms a woman says. 0 of 823 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -979,3 +979,42 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `99ef9a0b72` | мать | mat' | example for Ь ь: una madre |  |
 | `2ce7623bd1` | твёрдый знак | tvyórdyy znak | name of Ъ ъ (letter) |  |
 | `239611a214` | съешь | syesh' | example for Ъ ъ: cómetelo todo |  |
+
+## Short texts
+
+| File name | Ruso | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `2eb7f5efbc` | откры́то | otkrýto | Letreros en la calle: Abierto |  |
+| `567d8e9c6a` | сего́дня закры́то | sevódnya zakrýto | Letreros en la calle: Cerrado hoy |  |
+| `cdfe1e3a66` | вы́ход | výjod | Letreros en la calle: Salida |  |
+| `8102b2faff` | туале́т | tualét | Letreros en la calle: Baño |  |
+| `4a612de1fd` | апте́ка | aptéka | Letreros en la calle: Farmacia |  |
+| `387015a78c` | здра́вствуйте! меня́ зову́т А́нна. | zdrástvuyte! menyá zovút Ánna. | Anna se presenta: ¡Hola! Me llamo Anna. |  |
+| `3db22d092f` | я живу́ в Москве́. | ya zhivú v Moskvé. | Anna se presenta: Vivo en Moscú. |  |
+| `5fe6145ffb` | мне три́дцать лет, и я учи́тельница. | mne trídtsat' let, i ya uchítel'nitsa. | Anna se presenta: Tengo treinta años y soy maestra. |  |
+| `48e5868f1a` | я за́мужем, и у меня́ дво́е дете́й. | ya zámuzhem, i u menyá dvóye detéy. | Anna se presenta: Estoy casada y tengo dos hijos. |  |
+| `8e65c15a9d` | я люблю́ му́зыку. | ya lyublyú múzyku. | Anna se presenta: Me gusta la música. |  |
+| `04a1d9bb85` | сходи́ на ры́нок, пожа́луйста. | sjodí na rýnok, pozháluysta. | La lista de compras: Por favor, ve al mercado. |  |
+| `0f0794f7a8` | нам нужны́ хлеб, молоко́ и я́йца. | nam nuzhný jleb, molokó i yáytsa. | La lista de compras: Necesitamos pan, leche y huevos. |  |
+| `298b2f4542` | и килогра́мм помидо́ров. | i kilográmm pomidórov. | La lista de compras: Y un kilo de tomates. |  |
+| `56a4e25881` | не покупа́й ры́бу: э́то сли́шком до́рого. | ne pokupáy rýbu: éto slíshkom dórogo. | La lista de compras: No compres pescado: es demasiado caro. |  |
+| `96fd412042` | спаси́бо! уви́димся ве́чером. | spasíbo! uvídimsya vécherom. | La lista de compras: ¡Gracias! Nos vemos esta noche. |  |
+| `b822963d63` | приве́т! я сейча́с в Каза́ни. | privét! ya seychás v Kazáni. | Un mensaje desde Kazán: ¡Hola! Ahora estoy en Kazán. |  |
+| `f2cd76218f` | я здесь впервы́е, и здесь о́чень краси́во. | ya zdes' vpervýye, i zdes' óchen' krasívo. | Un mensaje desde Kazán: Es mi primera vez aquí, y es muy bonito. |  |
+| `dc5d41ea2e` | вчера́ я ходи́ла в музе́й. | vcherá ya jodíla v muzéy. | Un mensaje desde Kazán: Ayer fui al museo. |  |
+| `d82ad81287` | еда́ о́чень вку́сная, и э́то дёшево. | yedá óchen' vkúsnaya, i éto dyóshevo. | Un mensaje desde Kazán: La comida es muy buena y es barata. |  |
+| `06d2ac04d6` | за́втра бу́дет дождь, поэ́тому я бу́ду в гости́нице. | závtra búdet dozhd', poétomu ya búdu v gostínitse. | Un mensaje desde Kazán: Mañana va a llover, así que me quedo en el hotel. |  |
+| `76127f992a` | я скуча́ю по тебе́! | ya skucháyu po tebé! | Un mensaje desde Kazán: ¡Te extraño! |  |
+| `7f015e0cc2` | здра́вствуй, дорого́й! как ты сего́дня? | zdrástvuy, dorogóy! kak ty sevódnya? | Un mensaje de la abuela: ¡Hola, mi amor! ¿Cómo estás hoy? |  |
+| `e448772251` | здра́вствуй, дорога́я! как ты сего́дня? | zdrástvuy, dorogáya! kak ty sevódnya? | Un mensaje de la abuela: ¡Hola, mi amor! ¿Cómo estás hoy? |  |
+| `0b86242e98` | ма́ма говори́т, что у тебя́ температу́ра. | máma govorít, shto u tebyá temperatúra. | Un mensaje de la abuela: Tu mamá dice que tienes fiebre. |  |
+| `9ba3c6f0c6` | пей чай и мно́го спи. | pey chay i mnógo spi. | Un mensaje de la abuela: Toma té y duerme mucho. |  |
+| `27c3ae5d61` | не ходи́ за́втра на рабо́ту. | ne jodí závtra na rabótu. | Un mensaje de la abuela: No vayas al trabajo mañana. |  |
+| `48596331ae` | я молю́сь за тебя́. | ya molyús' za tebyá. | Un mensaje de la abuela: Estoy orando por ti. |  |
+| `e6c6beab56` | выздора́вливай! храни́ тебя́ Бог! | vyzdorávlivay! jraní tebyá Bog! | Un mensaje de la abuela: Que te mejores pronto. ¡Dios te bendiga! |  |
+| `3e68f033c9` | одна́жды О́льга пошла́ на ры́нок. | odnázhdy Ól'ga poshlá na rýnok. | La billetera perdida: Un día, Olga fue al mercado. |  |
+| `869c97e147` | вдруг она́ сказа́ла: "где мой кошелёк?" | vdrug oná skazála: "gde moy koshelyók?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `0aad30eee9` | она́ о́чень волнова́лась. | oná óchen' volnoválas'. | La billetera perdida: Estaba muy preocupada. |  |
+| `0cea6a5c9b` | мужчи́на сказа́л: "э́то ваш кошелёк?" | muzhchína skazál: "éto vash koshelyók?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `0c91044625` | "да! спаси́бо!" сказа́ла О́льга. | "da! spasíbo!" skazála Ól'ga. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Olga. |  |
+| `1b22e47f1d` | в конце́ она́ была́ сча́стлива. "сла́ва Бо́гу!" | v kontsé oná bylá schástliva. "sláva Bógu!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |

@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 789 recorded so far.
+For a man: these are the forms a man says. 0 of 805 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -979,3 +979,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `99ef9a0b72` | мать | mat' | example for Ь ь: una madre |  |
 | `2ce7623bd1` | твёрдый знак | tvyórdyy znak | name of Ъ ъ (letter) |  |
 | `239611a214` | съешь | syesh' | example for Ъ ъ: cómetelo todo |  |
+
+## Short texts
+
+| File name | Ruso | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `2eb7f5efbc` | откры́то | otkrýto | Letreros en la calle: Abierto |  |
+| `567d8e9c6a` | сего́дня закры́то | sevódnya zakrýto | Letreros en la calle: Cerrado hoy |  |
+| `cdfe1e3a66` | вы́ход | výjod | Letreros en la calle: Salida |  |
+| `8102b2faff` | туале́т | tualét | Letreros en la calle: Baño |  |
+| `4a612de1fd` | апте́ка | aptéka | Letreros en la calle: Farmacia |  |
+| `80c01c6962` | приве́т! извини́, я опозда́л. | privét! izviní, ya opozdál. | Un amigo que llega tarde: ¡Hola! Perdón, voy tarde. |  |
+| `a32e3f7478` | идёт си́льный дождь. | idyót síl'nyy dozhd'. | Un amigo que llega tarde: Está lloviendo mucho. |  |
+| `c543cf0c13` | я в авто́бусе. | ya v avtóbuse. | Un amigo que llega tarde: Estoy en el autobús. |  |
+| `73989c0a53` | че́рез де́сять мину́т я бу́ду в кафе́. | chérez désyat' minút ya búdu v kafé. | Un amigo que llega tarde: Llego al café en diez minutos. |  |
+| `d5b27b2e66` | я о́чень го́лоден! до встре́чи! | ya óchen' góloden! do vstréchi! | Un amigo que llega tarde: ¡Tengo mucha hambre! ¡Nos vemos pronto! |  |
+| `3e68f033c9` | одна́жды О́льга пошла́ на ры́нок. | odnázhdy Ól'ga poshlá na rýnok. | La billetera perdida: Un día, Olga fue al mercado. |  |
+| `869c97e147` | вдруг она́ сказа́ла: "где мой кошелёк?" | vdrug oná skazála: "gde moy koshelyók?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `0aad30eee9` | она́ о́чень волнова́лась. | oná óchen' volnoválas'. | La billetera perdida: Estaba muy preocupada. |  |
+| `0cea6a5c9b` | мужчи́на сказа́л: "э́то ваш кошелёк?" | muzhchína skazál: "éto vash koshelyók?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `0c91044625` | "да! спаси́бо!" сказа́ла О́льга. | "da! spasíbo!" skazála Ól'ga. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Olga. |  |
+| `1b22e47f1d` | в конце́ она́ была́ сча́стлива. "сла́ва Бо́гу!" | v kontsé oná bylá schástliva. "sláva Bógu!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |
